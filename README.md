@@ -248,14 +248,7 @@ pytest
 
 Priority tests: two buyers purchasing the last item, duplicate webhooks, late payments, and a seller trying to edit another seller's product.
 
-## 🎯 Roadmap
-- [ ] Setup, database and authentication
-- [ ] Product catalogue and seller dashboard
-- [ ] Cart and checkout
-- [ ] Payments and webhooks
-- [ ] AI shopping assistant
-- [ ] Deployment
-- [ ] Later: reviews, seller payouts, refunds, visual search
+
 
 ---
 
